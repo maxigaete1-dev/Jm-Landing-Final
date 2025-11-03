@@ -1,0 +1,11 @@
+# Sistema / OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Node (por si agregas tooling más adelante)
+node_modules/
+dist/
